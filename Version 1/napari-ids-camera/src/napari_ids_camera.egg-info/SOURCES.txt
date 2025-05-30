@@ -1,0 +1,15 @@
+README.md
+setup.cfg
+setup.py
+src/napari_ids_camera/__init__.py
+src/napari_ids_camera/_widget.py
+src/napari_ids_camera/camera_control.py
+src/napari_ids_camera/napari.yaml
+src/napari_ids_camera/segmentation.py
+src/napari_ids_camera/timelapse.py
+src/napari_ids_camera.egg-info/PKG-INFO
+src/napari_ids_camera.egg-info/SOURCES.txt
+src/napari_ids_camera.egg-info/dependency_links.txt
+src/napari_ids_camera.egg-info/entry_points.txt
+src/napari_ids_camera.egg-info/requires.txt
+src/napari_ids_camera.egg-info/top_level.txt

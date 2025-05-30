@@ -1,0 +1,18 @@
+Metadata-Version: 2.2
+Name: napari-ids-camera
+Version: 0.1.0
+Summary: Napari plugin for IDS camera timelapse + Cellpose
+Author: Arkajyoti Sarkar
+Author-email: Arkajyoti.Sarkar@vub.be
+License: BSD-3-Clause
+Classifier: Framework :: napari
+Classifier: Programming Language :: Python :: 3
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Requires-Dist: napari>=0.6.0
+Requires-Dist: numpy>=1.20
+Requires-Dist: opencv-python
+Requires-Dist: cellpose
+Requires-Dist: ids_peak
+Requires-Dist: ids_peak_ipl
+Requires-Dist: magicgui

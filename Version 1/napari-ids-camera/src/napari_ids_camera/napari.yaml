@@ -1,0 +1,14 @@
+name: napari-ids-camera
+display_name: IDS Camera Control
+schema_version: '0.1.0'
+
+contributions:
+  commands:
+    - id: napari-ids-camera.camera_widget
+      python_name: napari_ids_camera:camera_widget
+      title: IDS Camera Control
+
+  widgets:
+    - command: napari-ids-camera.camera_widget
+      display_name: IDS Camera Control
+      autogenerate: true    # ← add this line!
