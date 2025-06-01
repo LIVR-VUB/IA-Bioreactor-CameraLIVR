@@ -25,7 +25,7 @@ This project enables long-duration timelapse imaging (72 hours) using a monochro
 - Install the **IDS peak SDK** for your operating system.
 - Ensure the camera is recognized via IDS Peak Cockpit before using Python.
 
-### 2. Python Environment
+### 2. Python Environment (Basic-capture)
 We recommend using a virtual environment:
 
 
@@ -34,6 +34,15 @@ python -m venv venv
 source venv/bin/activate  # or venv\Scripts\activate on Windows
 pip install -r requirements.txt
 pip install notebook
+```
+
+### 2. Python Environment (Illumination Correction)
+We recommend using a virtual environment:
+
+
+```bash
+conda env create -f illum_env.yml
+conda activate microscopy_preproc
 ```
 
 *It is also suggested to make a custom jupyter kernel for the environment, which might be useful at some point*
