@@ -10,7 +10,6 @@ This project enables long-duration timelapse imaging (72 hours) using a monochro
 - Pause/resume using flag files
 - Ready for integration with Cellpose for live segmentation
 
-## Getting Started
 
 # Setup Instructions for IDS Timelapse Imaging
 
@@ -29,10 +28,15 @@ This project enables long-duration timelapse imaging (72 hours) using a monochro
 ### 2. Python Environment
 We recommend using a virtual environment:
 
+
 ```bash
 python -m venv venv
 source venv/bin/activate  # or venv\Scripts\activate on Windows
 pip install -r requirements.txt
+pip install notebook
+```
+
+*It is also suggested to make a custom jupyter kernel for the environment, which might be useful at some point*
 
 
 ## License
